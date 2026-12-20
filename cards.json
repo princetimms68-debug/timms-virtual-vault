@@ -1,0 +1,195 @@
+[
+  {
+    "name": "Base Freshman",
+    "rarity": "Unnumbered",
+    "auto": false,
+    "images": [
+      "cards/ST-001_Front.png",
+      "cards/ST-001_Back.png"
+    ],
+    "id": "ST-001",
+    "type": "freshman",
+    "series": "SEVEN \u2014 The Freshman Collection",
+    "moment": false,
+    "numbered": false,
+    "displayId": "ST-001",
+    "subtitle": "True freshman \u00b7 Oklahoma State \u00b7 #7"
+  },
+  {
+    "name": "Silver Parallel",
+    "rarity": "/199",
+    "auto": false,
+    "images": [
+      "cards/ST-002_Front.png",
+      "cards/ST-002_Back.png"
+    ],
+    "id": "ST-002",
+    "type": "freshman",
+    "series": "SEVEN \u2014 The Freshman Collection",
+    "moment": false,
+    "numbered": true,
+    "displayId": "ST-002",
+    "subtitle": "True freshman \u00b7 Oklahoma State \u00b7 #7"
+  },
+  {
+    "name": "Orange Parallel",
+    "rarity": "/25",
+    "auto": false,
+    "images": [
+      "cards/ST-003_Front.png",
+      "cards/ST-003_Back.png"
+    ],
+    "id": "ST-003",
+    "type": "freshman",
+    "series": "SEVEN \u2014 The Freshman Collection",
+    "moment": false,
+    "numbered": true,
+    "displayId": "ST-003",
+    "subtitle": "True freshman \u00b7 Oklahoma State \u00b7 #7"
+  },
+  {
+    "name": "Gold Autograph",
+    "rarity": "/10",
+    "auto": true,
+    "images": [
+      "cards/ST-004_Front.png",
+      "cards/ST-004_Back.png"
+    ],
+    "id": "ST-004",
+    "type": "freshman",
+    "series": "SEVEN \u2014 The Freshman Collection",
+    "moment": false,
+    "numbered": true,
+    "displayId": "ST-004",
+    "subtitle": "True freshman \u00b7 Oklahoma State \u00b7 #7"
+  },
+  {
+    "name": "Black Autograph",
+    "rarity": "/5",
+    "auto": true,
+    "images": [
+      "cards/ST-005_Front.png",
+      "cards/ST-005_Back.png"
+    ],
+    "id": "ST-005",
+    "type": "freshman",
+    "series": "SEVEN \u2014 The Freshman Collection",
+    "moment": false,
+    "numbered": true,
+    "displayId": "ST-005",
+    "subtitle": "True freshman \u00b7 Oklahoma State \u00b7 #7"
+  },
+  {
+    "name": "Orange Mojo Autograph",
+    "rarity": "1/1",
+    "auto": true,
+    "images": [
+      "cards/ST-006_Front.png",
+      "cards/ST-006_Back.png"
+    ],
+    "id": "ST-006",
+    "type": "freshman",
+    "series": "SEVEN \u2014 The Freshman Collection",
+    "moment": false,
+    "numbered": true,
+    "displayId": "ST-006",
+    "subtitle": "True freshman \u00b7 Oklahoma State \u00b7 #7"
+  },
+  {
+    "name": "Bedlam Moment",
+    "rarity": "Special release",
+    "auto": false,
+    "images": [
+      "cards/ST-007_Front.png",
+      "cards/ST-007_Back.png"
+    ],
+    "id": "ST-007",
+    "type": "moment",
+    "series": "SEVEN \u2014 The Freshman Collection",
+    "moment": true,
+    "numbered": false,
+    "displayId": "ST-007",
+    "subtitle": "Bedlam 30\u201323 \u00b7 17 TKL \u00b7 2 INT \u00b7 pick-six"
+  },
+  {
+    "name": "Personal Artist Proof",
+    "rarity": "AP 1/1",
+    "auto": true,
+    "images": [
+      "cards/ST-008_Front.png",
+      "cards/ST-008_Back.png"
+    ],
+    "id": "ST-008",
+    "type": "freshman",
+    "series": "SEVEN \u2014 The Freshman Collection",
+    "moment": false,
+    "numbered": true,
+    "displayId": "ST-008",
+    "subtitle": "True freshman \u00b7 Oklahoma State \u00b7 #7"
+  },
+  {
+    "name": "Autograph Artist Proof",
+    "rarity": "AP /5",
+    "auto": true,
+    "images": [
+      "cards/ST-009_Front.png",
+      "cards/ST-009_Back.png"
+    ],
+    "id": "ST-009",
+    "type": "freshman",
+    "series": "SEVEN \u2014 The Freshman Collection",
+    "moment": false,
+    "numbered": true,
+    "displayId": "ST-009",
+    "subtitle": "True freshman \u00b7 Oklahoma State \u00b7 #7"
+  },
+  {
+    "name": "Defensive Trifecta",
+    "rarity": "/50",
+    "auto": true,
+    "images": [
+      "cards/ST-010_Front.png",
+      "cards/ST-010_Back.png"
+    ],
+    "landscape": true,
+    "id": "ST-010",
+    "type": "moment",
+    "series": "Game Day Moments",
+    "moment": true,
+    "numbered": true,
+    "displayId": "ST-010",
+    "subtitle": "Week 4 \u00b7 Arizona State \u00b7 16 TKL \u00b7 1 INT \u00b7 1 SACK \u00b7 1 FF"
+  },
+  {
+    "name": "The Twenty Club \u2014 Manhattan Moment",
+    "rarity": "/99",
+    "auto": false,
+    "images": [
+      "cards/ST-011_Front.png",
+      "cards/ST-011_Back.png"
+    ],
+    "id": "ST-011",
+    "type": "moment",
+    "series": "The Twenty Club",
+    "moment": true,
+    "numbered": true,
+    "displayId": "ST-011",
+    "subtitle": "Week 5 \u00b7 Kansas State \u00b7 21 TKL \u00b7 3 TFL \u00b7 1 INT \u00b7 1 SACK"
+  },
+  {
+    "name": "CT-012 \u2014 House Call",
+    "rarity": "/99",
+    "auto": false,
+    "images": [
+      "cards/CT-012_Front.png",
+      "cards/CT-012_Back.png"
+    ],
+    "id": "CT-012",
+    "type": "moment",
+    "series": "Game Day Moments",
+    "moment": true,
+    "numbered": true,
+    "displayId": "CT-012",
+    "subtitle": "Week 6 \u00b7 Baylor \u00b7 86-yard punt return TD \u00b7 20 TKL \u00b7 2 INT"
+  }
+]
